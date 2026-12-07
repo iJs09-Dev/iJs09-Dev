@@ -54,7 +54,7 @@ y arquitectura de software.
 ### ⚙️ Desarrollo Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,sequelize" />
+  <img src="https://skillicons.dev/icons?i=nodejs,php" />
 </p>
 
 - Node.js
@@ -63,7 +63,7 @@ y arquitectura de software.
 ### 🗄️ Bases de datos
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 - MySQL
@@ -82,7 +82,7 @@ y arquitectura de software.
 ### 🧪 Pruebas y documentación de software
 
 <p>
-  <img src="https://skillicons.dev/icons?i=jest,postman" />
+  <img src="https://skillicons.dev/icons?i=postman" />
 </p>
 
 - Postman
@@ -105,7 +105,7 @@ y arquitectura de software.
 ### 🌐 Plataformas de despliegue
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vercel,netlify" />
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,render" />
 </p>
 
 - Vercel
@@ -126,8 +126,6 @@ automatización de procesos empresariales.
 - Microsoft Copilot Studio
 - Microsoft Power Automate
 - Agentes de Inteligencia Artificial
-- Model Context Protocol (MCP)
-- Integración de herramientas de IA
 - Automatización de procesos
 
 ---
@@ -139,9 +137,7 @@ automatización de procesos empresariales.
 </p>
 
 - Microsoft Azure
-- Amazon Web Services (AWS)
 - Docker y contenedores
-- DevOps y CI/CD
 - GitHub Actions
 - Arquitectura de software
 - Principios SOLID y Clean Code
